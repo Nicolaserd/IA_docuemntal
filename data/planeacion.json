@@ -1,0 +1,1455 @@
+{
+  "source": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/apl_gen_ini.jsp?id=2",
+  "process_title": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+  "structure_summary": {
+    "MANUAL DE CALIDAD": "0",
+    "MANUAL": "5",
+    "CARACTERIZACION": "1",
+    "PROCEDIMIENTO": "11",
+    "PLAN": "0",
+    "PROGRAMA": "1",
+    "FORMATOS": "12",
+    "GUIA": "4",
+    "INSTRUCTIVO": "3",
+    "DOCUMENTO EXTERNO": "2"
+  },
+  "main_items": [
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "version": "20",
+      "updated_at": "2025-10-02",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=265&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "version": "13",
+      "updated_at": "2025-07-18",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=267&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "version": "24",
+      "updated_at": "2025-02-25",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=268&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "version": "14",
+      "updated_at": "2024-12-04",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=271&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP13 - VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS",
+      "version": "8",
+      "updated_at": "2024-12-04",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1494&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "version": "14",
+      "updated_at": "2025-10-02",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1682&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "version": "10",
+      "updated_at": "2024-11-05",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1694&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "version": "1",
+      "updated_at": "2022-07-22",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2660&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "version": "1",
+      "updated_at": "2022-07-22",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2661&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP19 - PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG",
+      "version": "1",
+      "updated_at": "2022-07-22",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2662&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROCEDIMIENTOS",
+      "title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "version": "4",
+      "updated_at": "2026-04-29",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2713&id1=PROCEDIMIENTO"
+    },
+    {
+      "section": "PROGRAMA",
+      "title": "EPI-PG01 - PROGRAMA DE TRANSPARENCIA Y ETICA PUBLICA",
+      "version": "3",
+      "updated_at": "2026-01-27",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2951&id1=PROGRAMA"
+    }
+  ],
+  "detail_pages": [
+    {
+      "item_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "page_title": "ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES - EPIP02",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=265&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-10-02_10025_1.pdf",
+      "saved_page": "pages\\01_EPIP02_-_ESTIMACION_DE_INGRESOS_GASTOS_Y_DEFINICION_DE_DISPOSICIONES_GENERALES.html"
+    },
+    {
+      "item_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "page_title": "SISTEMA ESTADISTICO UNIVERSITARIO - EPIP04",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=267&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-07-21_9772_1.pdf",
+      "saved_page": "pages\\02_EPIP04_-_SISTEMA_ESTADISTICO_UNIVERSITARIO.html"
+    },
+    {
+      "item_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "page_title": "GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA - EPIP05",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=268&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-06-05_9735_1.pdf",
+      "saved_page": "pages\\03_EPIP05_-_GESTION_DEL_BANCO_UNIVERSITARIO_DE_PROGRAMAS_Y_PROYECTOS_DE_INVERSION_DE_LA_UNIVERSIDAD_DE_CUNDINAMARCA.html"
+    },
+    {
+      "item_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "page_title": "RENDICION DE CUENTAS Y BALANCE SOCIAL - EPIP09",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=271&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2024-12-18_9356_1.pdf",
+      "saved_page": "pages\\04_EPIP09_-_RENDICION_DE_CUENTAS_Y_BALANCE_SOCIAL.html"
+    },
+    {
+      "item_title": "EPIP13 - VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS",
+      "page_title": "VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS - EPIP13",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1494&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2024-12-18_9360_1.pdf",
+      "saved_page": "pages\\05_EPIP13_-_VIABILIZACION_DE_ASIGNACION_DE_ESPACIOS_FISICOS.html"
+    },
+    {
+      "item_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "page_title": "ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES - EPIP14",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1682&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-10-02_10026_1.pdf",
+      "saved_page": "pages\\06_EPIP14_-_ELABORACION_Y_SEGUIMIENTO_DE_PLANES_INSTITUCIONALES.html"
+    },
+    {
+      "item_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "page_title": "PROCEDIMIENTO REVISION POR LA DIRECCION - EPIP15",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=1694&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-03-20_9116_1.pdf",
+      "saved_page": "pages\\07_EPIP15_-_PROCEDIMIENTO_REVISION_POR_LA_DIRECCION.html"
+    },
+    {
+      "item_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "page_title": "GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO - EPIP17",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2660&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-27_7467_1.pdf",
+      "saved_page": "pages\\08_EPIP17_-_GESTION_Y_VALORACION_INICIAL_Y_FINAL_DEL_CONOCIMIENTO.html"
+    },
+    {
+      "item_title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "page_title": "LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA - EPIP18",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2661&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-25_7468_1.pdf",
+      "saved_page": "pages\\09_EPIP18_-_LINEAMIENTOS_PARA_EL_DILIGENCIAMIENTO_DEL_APLICATIVO_ITA.html"
+    },
+    {
+      "item_title": "EPIP19 - PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG",
+      "page_title": "PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG - EPIP19",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2662&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-25_7469_1.pdf",
+      "saved_page": "pages\\10_EPIP19_-_PROCEDIMIENTO_PARA_EL_DILIGENCIAMIENTO_DEL_FURAG_MIPG.html"
+    },
+    {
+      "item_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "page_title": "CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION - EPIP22",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2713&id1=PROCEDIMIENTO",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-04-29_10469_1.pdf",
+      "saved_page": "pages\\11_EPIP22_-_CONSTRUCCION_Y_SEGUIMIENTO_DE_PLANES_DE_ACCION.html"
+    },
+    {
+      "item_title": "EPI-PG01 - PROGRAMA DE TRANSPARENCIA Y ETICA PUBLICA",
+      "page_title": "PROGRAMA DE TRANSPARENCIA Y ETICA PUBLICA - EPI-PG01",
+      "detail_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/sad_pro_pro.jsp?id=2951&id1=PROGRAMA",
+      "complete_document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-01-27_10270_1.pdf",
+      "saved_page": "pages\\12_EPI-PG01_-_PROGRAMA_DE_TRANSPARENCIA_Y_ETICA_PUBLICA.html"
+    }
+  ],
+  "related_documents": [
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF005",
+      "document_type": "FORMATOS",
+      "name": "CERTIFICACION",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8704_1.pdf&id=829&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8704_2.docx&id=829&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF008",
+      "document_type": "FORMATOS",
+      "name": "ACUERDO",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_1.pdf&id=832&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_2.docx&id=832&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF009",
+      "document_type": "FORMATOS",
+      "name": "RESOLUCION",
+      "version": "11",
+      "approved_at": "2025-01-28",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-28_9423_1.pdf&id=833&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-05_9423_2.docx&id=833&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF053",
+      "document_type": "FORMATOS",
+      "name": "CERTIFICACION DE ESTIMACION DE INVERSION",
+      "version": "2",
+      "approved_at": "2025-01-30",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-31_9427_1.pdf&id=2353&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-31_9427_1.docx&id=2353&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF060",
+      "document_type": "FORMATOS",
+      "name": "SOLICITUD NECESIDADES PRESUPUESTO FUNCIONAMIENTO",
+      "version": "3",
+      "approved_at": "2026-03-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-03-14_10313_1.pdf&id=2871&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    },
+    {
+      "parent_title": "EPIP02 - ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIG004",
+      "document_type": "GUIA",
+      "name": "GUIA DE SEGUIMIENTO A LA EJECUCION PRESUPUESTAL",
+      "version": "4",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-05_9736_1.pdf&id=2525&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIG006",
+      "document_type": "GUIA",
+      "name": "GUIA PARA LA CARACTERIZACION INSTITUCIONAL",
+      "version": "2",
+      "approved_at": "2022-12-16",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2023-01-26_7715_1.pdf&id=2594&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPII004",
+      "document_type": "INSTRUCTIVO",
+      "name": "INSTRUCTIVO PROCEDIMIENTO SISTEMA ESTADISTICO UNIVERSITARIO",
+      "version": "9",
+      "approved_at": "2025-07-18",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-13_9890_1.pdf&id=275&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP04 - SISTEMA ESTADISTICO UNIVERSITARIO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIX001",
+      "document_type": "DOCUMENTO EXTERNO",
+      "name": "REPORTE SNIES",
+      "version": "2",
+      "approved_at": "2017-10-05",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2017-10-05_3996_1.pdf&id=1398&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIM004",
+      "document_type": "MANUAL",
+      "name": "METODOLOGIA PARA LA GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "version": "1",
+      "approved_at": "2022-04-29",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-05-10_7381_1.pdf&id=2638&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIP02",
+      "document_type": "PROCEDIMIENTO",
+      "name": "ESTIMACION DE INGRESOS, GASTOS Y DEFINICION DE DISPOSICIONES GENERALES",
+      "version": "20",
+      "approved_at": "2025-10-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10025_1.pdf&id=265&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF050",
+      "document_type": "FORMATOS",
+      "name": "SOLICITUDES ANTE EL BANCO DE PROYECTOS",
+      "version": "7",
+      "approved_at": "2025-01-30",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-11-21_9426_1.pdf&id=1801&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-11-21_9426_2.xlsx&id=1801&tipo=2"
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF054",
+      "document_type": "FORMATOS",
+      "name": "SEGUIMIENTO PROYECTOS DE INVERSION",
+      "version": "2",
+      "approved_at": "2025-10-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10029_1.pdf&id=2576&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10029_1.xlsx&id=2576&tipo=2"
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF058",
+      "document_type": "FORMATOS",
+      "name": "ANALISIS PRESUPUESTAL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE LA UCUNDINAMARCA",
+      "version": "2",
+      "approved_at": "2024-10-23",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-25_8977_1.pdf&id=2784&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-29_8977_2.xlsx&id=2784&tipo=2"
+    },
+    {
+      "parent_title": "EPIP05 - GESTION DEL BANCO UNIVERSITARIO DE PROGRAMAS Y PROYECTOS DE INVERSION DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPII006",
+      "document_type": "INSTRUCTIVO",
+      "name": "INSTRUCTIVO PARA LA GESTION DE LAS FASES 1 Y 2 DEL CICLO DE VIDA DE LOS PROYECTOS DE INVERSION EN LA UCUNDINAMARCA",
+      "version": "3",
+      "approved_at": "2025-10-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10028_1.pdf&id=2640&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIM005",
+      "document_type": "MANUAL",
+      "name": "ESTRATEGIAS PARA LA RENDICION DE CUENTAS UCUNDINAMARCA: ABIERTA Y CLARA",
+      "version": "2",
+      "approved_at": "2023-08-16",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2023-08-17_8048_1.pdf&id=2639&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE COMUNICACIONES",
+      "code": "ECOP01",
+      "document_type": "PROCEDIMIENTO",
+      "name": "PROCEDIMIENTO UNICO DE SOLICITUDES",
+      "version": "22",
+      "approved_at": "2024-08-30",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-02_8681_1.pdf&id=854&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "SEGUIMIENTO, EVALUACIÓN Y CONTROL",
+      "process": "GESTIÓN CONTROL INTERNO",
+      "code": "SCIP11",
+      "document_type": "PROCEDIMIENTO",
+      "name": "ACOMPANAMIENTO, ASESORAMIENTO Y SEGUIMIENTO POR PARTE DE CONTROL INTERNO",
+      "version": "14",
+      "approved_at": "2024-09-30",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-01_8919_1.pdf&id=939&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF003",
+      "document_type": "FORMATOS",
+      "name": "CIRCULAR",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-01-28_8702_1.pdf&id=827&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-01-28_8702_2.docx&id=827&tipo=2"
+    },
+    {
+      "parent_title": "EPIP09 - RENDICION DE CUENTAS Y BALANCE SOCIAL",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP13 - VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DE BIENES Y SERVICIOS",
+      "code": "ABSP09",
+      "document_type": "PROCEDIMIENTO",
+      "name": "MANTENIMIENTO PLANTA FISICA",
+      "version": "16",
+      "approved_at": "2024-12-12",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-01_9263_1.pdf&id=510&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP13 - VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP13 - VIABILIZACION DE ASIGNACION DE ESPACIOS FISICOS",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF047",
+      "document_type": "FORMATOS",
+      "name": "SOLICITUD DE NECESIDAD Y DISPOSICION DE ESPACIOS FISICOS",
+      "version": "5",
+      "approved_at": "2024-12-04",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-18_9359_1.pdf&id=1491&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-18_9359_1.docx&id=1491&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIM003",
+      "document_type": "MANUAL",
+      "name": "MANUAL LINEAMIENTOS PARA LA GESTION DEL CONOCIMIENTO Y LA INNOVACION",
+      "version": "1",
+      "approved_at": "2021-03-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-03-31_6628_1.pdf&id=2526&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "SEGUIMIENTO, EVALUACIÓN Y CONTROL",
+      "process": "GESTIÓN CONTROL INTERNO",
+      "code": "SCIP02",
+      "document_type": "PROCEDIMIENTO",
+      "name": "ACCIONES CORRECTIVAS Y DE MEJORA",
+      "version": "23",
+      "approved_at": "2025-03-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-03-26_9574_1.pdf&id=1052&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF008",
+      "document_type": "FORMATOS",
+      "name": "ACUERDO",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_1.pdf&id=832&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_2.docx&id=832&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF009",
+      "document_type": "FORMATOS",
+      "name": "RESOLUCION",
+      "version": "11",
+      "approved_at": "2025-01-28",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-28_9423_1.pdf&id=833&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-05_9423_2.docx&id=833&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF049",
+      "document_type": "FORMATOS",
+      "name": "PLAN DE ACCION",
+      "version": "10",
+      "approved_at": "2026-04-29",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.pdf&id=1650&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.xls&id=1650&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF055",
+      "document_type": "FORMATOS",
+      "name": "SOLICITUD DE CAMBIO Y/O AJUSTE A PLAN DE DESARROLLO INSTITUCIONAL",
+      "version": "1",
+      "approved_at": "2021-09-14",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2021-11-09_7024_1.pdf&id=2577&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2021-11-09_7024_2.docx&id=2577&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    },
+    {
+      "parent_title": "EPIP14 - ELABORACION Y SEGUIMIENTO  DE PLANES INSTITUCIONALES",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIG007",
+      "document_type": "GUIA",
+      "name": "GUIA PARA EL DISENO Y REDISENO DE LA ESTRUCTURA ORGANIZACIONAL QUE AFECTE O NO LA PLANTA DE PERSONAL DE LA UNIVERSIDAD DE CUNDINAMARCA",
+      "version": "1",
+      "approved_at": "2022-05-05",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-05-05_7386_1.pdf&id=2641&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE COMUNICACIONES",
+      "code": "ECOP01",
+      "document_type": "PROCEDIMIENTO",
+      "name": "PROCEDIMIENTO UNICO DE SOLICITUDES",
+      "version": "22",
+      "approved_at": "2024-08-30",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-02_8681_1.pdf&id=854&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "SEGUIMIENTO, EVALUACIÓN Y CONTROL",
+      "process": "GESTIÓN CONTROL INTERNO",
+      "code": "SCIP02",
+      "document_type": "PROCEDIMIENTO",
+      "name": "ACCIONES CORRECTIVAS Y DE MEJORA",
+      "version": "23",
+      "approved_at": "2025-03-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-03-26_9574_1.pdf&id=1052&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF007",
+      "document_type": "FORMATOS",
+      "name": "COMUNICADO",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-15_8706_1.pdf&id=831&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8706_2.docx&id=831&tipo=2"
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF061",
+      "document_type": "FORMATOS",
+      "name": "MATRIZ DE ELEMENTOS DE ENTRADA DE LA REVISION POR LA DIRECCION",
+      "version": "2",
+      "approved_at": "2026-04-29",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10470_1.pdf&id=2933&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10470_1.xlsx&id=2933&tipo=2"
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    },
+    {
+      "parent_title": "EPIP15 - PROCEDIMIENTO REVISION POR LA DIRECCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIG005",
+      "document_type": "GUIA",
+      "name": "GUIA PARA LA MEDICION DE LA SATISFACCION DEL USUARIO",
+      "version": "2",
+      "approved_at": "2025-07-18",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-13_9892_1.pdf&id=2592&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOM001",
+      "document_type": "MANUAL",
+      "name": "MANUAL DE GESTION DOCUMENTAL",
+      "version": "11",
+      "approved_at": "2025-09-01",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-09-03_9964_1.pdf&id=822&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOM002",
+      "document_type": "MANUAL",
+      "name": "MAPA DE PROCESOS Y FLUJOS DOCUMENTALES DE\r\nLOS PROCESOS DE LA GESTION DOCUMENTAL",
+      "version": "3",
+      "approved_at": "2025-10-21",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-22_10079_1.pdf&id=2287&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOM003",
+      "document_type": "MANUAL",
+      "name": "MODELO DE REQUISITOS PARA LA GESTION DE\r\nDOCUMENTOS ELECTRONICOS PARA LA\r\nUNIVERSIDAD DE CUNDINAMARCA",
+      "version": "2",
+      "approved_at": "2024-11-19",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-11-20_9202_1.pdf&id=2289&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIM003",
+      "document_type": "MANUAL",
+      "name": "MANUAL LINEAMIENTOS PARA LA GESTION DEL CONOCIMIENTO Y LA INNOVACION",
+      "version": "1",
+      "approved_at": "2021-03-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-03-31_6628_1.pdf&id=2526&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF023",
+      "document_type": "FORMATOS",
+      "name": "TABLAS DE RETENCION DOCUMENTAL",
+      "version": "8",
+      "approved_at": "2026-03-13",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-15_10309_1.pdf&id=847&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-15_10309_2.xlsx&id=847&tipo=2"
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF027",
+      "document_type": "FORMATOS",
+      "name": "MATRIZ DE MEDICION Y SEGUIMIENTO A LOS PROCESOS DE GESTION",
+      "version": "10",
+      "approved_at": "2026-02-26",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-02-26_10281_1.pdf&id=1360&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-02-26_10281_1.xlsm&id=1360&tipo=2"
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF028",
+      "document_type": "FORMATOS",
+      "name": "GESTION DEL RIESGO Y LAS OPORTUNIDADES",
+      "version": "18",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-21_9625_1.pdf&id=1359&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-04_9625_2.xlsm&id=1359&tipo=2"
+    },
+    {
+      "parent_title": "EPIP17 - GESTION Y VALORACION INICIAL Y FINAL DEL CONOCIMIENTO",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGX001",
+      "document_type": "DOCUMENTO EXTERNO",
+      "name": "GUIA PARA LA ADMINISTRACION DEL RIESGO",
+      "version": "3",
+      "approved_at": "2024-02-28",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-03-06_8307_1.pdf&id=2096&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIP18",
+      "document_type": "PROCEDIMIENTO",
+      "name": "LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "version": "1",
+      "approved_at": "2022-07-22",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-07-25_7468_1.pdf&id=2661&tipo=1",
+      "record_url": null
+    },
+    {
+      "parent_title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP18 - LINEAMIENTOS PARA EL DILIGENCIAMIENTO DEL APLICATIVO ITA",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    },
+    {
+      "parent_title": "EPIP19 - PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP19 - PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP19 - PROCEDIMIENTO PARA EL DILIGENCIAMIENTO DEL FURAG MIPG",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF001",
+      "document_type": "FORMATOS",
+      "name": "CARTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF006",
+      "document_type": "FORMATOS",
+      "name": "INFORME",
+      "version": "10",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "APOYO",
+      "process": "GESTIÓN DOCUMENTAL",
+      "code": "ADOF010",
+      "document_type": "FORMATOS",
+      "name": "ACTA",
+      "version": "11",
+      "approved_at": "2024-09-02",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF001",
+      "document_type": "FORMATOS",
+      "name": "CRONOGRAMA DE ACTIVIDADES",
+      "version": "8",
+      "approved_at": "2025-02-25",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN DE PLANEACION INSTITUCIONAL",
+      "code": "EPIF049",
+      "document_type": "FORMATOS",
+      "name": "PLAN DE ACCION",
+      "version": "10",
+      "approved_at": "2026-04-29",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.pdf&id=1650&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.xls&id=1650&tipo=2"
+    },
+    {
+      "parent_title": "EPIP22 - CONSTRUCCION Y SEGUIMIENTO DE PLANES DE ACCION",
+      "macroprocess": "ESTRATÉGICO",
+      "process": "GESTIÓN SISTEMAS INTEGRADOS",
+      "code": "ESGF015",
+      "document_type": "FORMATOS",
+      "name": "REGISTRO DE ASISTENCIA",
+      "version": "11",
+      "approved_at": "2025-04-11",
+      "document_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "record_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2"
+    }
+  ],
+  "downloaded_files": [
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-10-02_10025_1.pdf",
+      "saved_as": "documents\\complete\\2025-10-02_10025_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-07-21_9772_1.pdf",
+      "saved_as": "documents\\complete\\2025-07-21_9772_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-06-05_9735_1.pdf",
+      "saved_as": "documents\\complete\\2025-06-05_9735_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2024-12-18_9356_1.pdf",
+      "saved_as": "documents\\complete\\2024-12-18_9356_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2024-12-18_9360_1.pdf",
+      "saved_as": "documents\\complete\\2024-12-18_9360_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2025-10-02_10026_1.pdf",
+      "saved_as": "documents\\complete\\2025-10-02_10026_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-03-20_9116_1.pdf",
+      "saved_as": "documents\\complete\\2026-03-20_9116_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-27_7467_1.pdf",
+      "saved_as": "documents\\complete\\2022-07-27_7467_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-25_7468_1.pdf",
+      "saved_as": "documents\\complete\\2022-07-25_7468_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2022-07-25_7469_1.pdf",
+      "saved_as": "documents\\complete\\2022-07-25_7469_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-04-29_10469_1.pdf",
+      "saved_as": "documents\\complete\\2026-04-29_10469_1.pdf"
+    },
+    {
+      "kind": "complete_document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/versiones/2026-01-27_10270_1.pdf",
+      "saved_as": "documents\\complete\\2026-01-27_10270_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8700_1.pdf&id=825&tipo=1",
+      "saved_as": "documents\\document\\2024-09-03_8700_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-11_8700_2.docx&id=825&tipo=2",
+      "saved_as": "documents\\record\\2024-10-11_8700_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8704_1.pdf&id=829&tipo=1",
+      "saved_as": "documents\\document\\2024-09-03_8704_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8704_2.docx&id=829&tipo=2",
+      "saved_as": "documents\\record\\2024-09-04_8704_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8705_1.pdf&id=830&tipo=1",
+      "saved_as": "documents\\document\\2024-09-03_8705_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-12_8705_2.docx&id=830&tipo=2",
+      "saved_as": "documents\\record\\2024-12-12_8705_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_1.pdf&id=832&tipo=1",
+      "saved_as": "documents\\document\\2025-06-10_8707_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-10_8707_2.docx&id=832&tipo=2",
+      "saved_as": "documents\\record\\2025-06-10_8707_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-28_9423_1.pdf&id=833&tipo=1",
+      "saved_as": "documents\\document\\2025-01-28_9423_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-05_9423_2.docx&id=833&tipo=2",
+      "saved_as": "documents\\record\\2025-02-05_9423_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-03_8709_1.pdf&id=834&tipo=1",
+      "saved_as": "documents\\document\\2024-09-03_8709_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8709_2.docx&id=834&tipo=2",
+      "saved_as": "documents\\record\\2024-09-04_8709_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-02-28_9467_1.pdf&id=278&tipo=1",
+      "saved_as": "documents\\document\\2025-02-28_9467_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-03_9467_2.xlsx&id=278&tipo=2",
+      "saved_as": "documents\\record\\2025-04-03_9467_2.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-31_9427_1.pdf&id=2353&tipo=1",
+      "saved_as": "documents\\document\\2025-01-31_9427_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-01-31_9427_1.docx&id=2353&tipo=2",
+      "saved_as": "documents\\record\\2025-01-31_9427_1.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-03-14_10313_1.pdf&id=2871&tipo=1",
+      "saved_as": "documents\\document\\2026-03-14_10313_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.pdf&id=608&tipo=1",
+      "saved_as": "documents\\document\\2025-04-11_9624_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-11_9624_1.docx&id=608&tipo=2",
+      "saved_as": "documents\\record\\2025-04-11_9624_1.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-05_9736_1.pdf&id=2525&tipo=1",
+      "saved_as": "documents\\document\\2025-06-05_9736_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2023-01-26_7715_1.pdf&id=2594&tipo=1",
+      "saved_as": "documents\\document\\2023-01-26_7715_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-13_9890_1.pdf&id=275&tipo=1",
+      "saved_as": "documents\\document\\2025-08-13_9890_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2017-10-05_3996_1.pdf&id=1398&tipo=1",
+      "saved_as": "documents\\document\\2017-10-05_3996_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-05-10_7381_1.pdf&id=2638&tipo=1",
+      "saved_as": "documents\\document\\2022-05-10_7381_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10025_1.pdf&id=265&tipo=1",
+      "saved_as": "documents\\document\\2025-10-02_10025_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-11-21_9426_1.pdf&id=1801&tipo=1",
+      "saved_as": "documents\\document\\2025-11-21_9426_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-11-21_9426_2.xlsx&id=1801&tipo=2",
+      "saved_as": "documents\\record\\2025-11-21_9426_2.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10029_1.pdf&id=2576&tipo=1",
+      "saved_as": "documents\\document\\2025-10-02_10029_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10029_1.xlsx&id=2576&tipo=2",
+      "saved_as": "documents\\record\\2025-10-02_10029_1.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-25_8977_1.pdf&id=2784&tipo=1",
+      "saved_as": "documents\\document\\2024-10-25_8977_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-29_8977_2.xlsx&id=2784&tipo=2",
+      "saved_as": "documents\\record\\2024-10-29_8977_2.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-02_10028_1.pdf&id=2640&tipo=1",
+      "saved_as": "documents\\document\\2025-10-02_10028_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2023-08-17_8048_1.pdf&id=2639&tipo=1",
+      "saved_as": "documents\\document\\2023-08-17_8048_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-02_8681_1.pdf&id=854&tipo=1",
+      "saved_as": "documents\\document\\2024-09-02_8681_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-10-01_8919_1.pdf&id=939&tipo=1",
+      "saved_as": "documents\\document\\2024-10-01_8919_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-01-28_8702_1.pdf&id=827&tipo=1",
+      "saved_as": "documents\\document\\2026-01-28_8702_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-01-28_8702_2.docx&id=827&tipo=2",
+      "saved_as": "documents\\record\\2026-01-28_8702_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-01_9263_1.pdf&id=510&tipo=1",
+      "saved_as": "documents\\document\\2025-08-01_9263_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-18_9359_1.pdf&id=1491&tipo=1",
+      "saved_as": "documents\\document\\2024-12-18_9359_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-12-18_9359_1.docx&id=1491&tipo=2",
+      "saved_as": "documents\\record\\2024-12-18_9359_1.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-03-31_6628_1.pdf&id=2526&tipo=1",
+      "saved_as": "documents\\document\\2022-03-31_6628_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-03-26_9574_1.pdf&id=1052&tipo=1",
+      "saved_as": "documents\\document\\2025-03-26_9574_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.pdf&id=1650&tipo=1",
+      "saved_as": "documents\\document\\2026-04-29_10468_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10468_1.xls&id=1650&tipo=2",
+      "saved_as": "documents\\record\\2026-04-29_10468_1.xls"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2021-11-09_7024_1.pdf&id=2577&tipo=1",
+      "saved_as": "documents\\document\\2021-11-09_7024_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2021-11-09_7024_2.docx&id=2577&tipo=2",
+      "saved_as": "documents\\record\\2021-11-09_7024_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-05-05_7386_1.pdf&id=2641&tipo=1",
+      "saved_as": "documents\\document\\2022-05-05_7386_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-15_8706_1.pdf&id=831&tipo=1",
+      "saved_as": "documents\\document\\2025-10-15_8706_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-09-04_8706_2.docx&id=831&tipo=2",
+      "saved_as": "documents\\record\\2024-09-04_8706_2.docx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10470_1.pdf&id=2933&tipo=1",
+      "saved_as": "documents\\document\\2026-04-29_10470_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-29_10470_1.xlsx&id=2933&tipo=2",
+      "saved_as": "documents\\record\\2026-04-29_10470_1.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-08-13_9892_1.pdf&id=2592&tipo=1",
+      "saved_as": "documents\\document\\2025-08-13_9892_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-09-03_9964_1.pdf&id=822&tipo=1",
+      "saved_as": "documents\\document\\2025-09-03_9964_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-10-22_10079_1.pdf&id=2287&tipo=1",
+      "saved_as": "documents\\document\\2025-10-22_10079_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2024-11-20_9202_1.pdf&id=2289&tipo=1",
+      "saved_as": "documents\\document\\2024-11-20_9202_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-15_10309_1.pdf&id=847&tipo=1",
+      "saved_as": "documents\\document\\2026-04-15_10309_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-04-15_10309_2.xlsx&id=847&tipo=2",
+      "saved_as": "documents\\record\\2026-04-15_10309_2.xlsx"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-02-26_10281_1.pdf&id=1360&tipo=1",
+      "saved_as": "documents\\document\\2026-02-26_10281_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2026-02-26_10281_1.xlsm&id=1360&tipo=2",
+      "saved_as": "documents\\record\\2026-02-26_10281_1.xlsm"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-04-21_9625_1.pdf&id=1359&tipo=1",
+      "saved_as": "documents\\document\\2025-04-21_9625_1.pdf"
+    },
+    {
+      "kind": "record",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-06-04_9625_2.xlsm&id=1359&tipo=2",
+      "saved_as": "documents\\record\\2025-06-04_9625_2.xlsm"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2025-03-06_8307_1.pdf&id=2096&tipo=1",
+      "saved_as": "documents\\document\\2025-03-06_8307_1.pdf"
+    },
+    {
+      "kind": "document",
+      "source_url": "https://plataforma.ucundinamarca.edu.co/aplicaciones/calidad/download.jsp?file=2022-07-25_7468_1.pdf&id=2661&tipo=1",
+      "saved_as": "documents\\document\\2022-07-25_7468_1.pdf"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# --- Node / Next ---
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+.npm/
+.pnpm-store/
+
+# --- Modelo / artefactos generados ---
+# Se regeneran con: python -m backend.main ingest && python -m backend.main train
+backend/artifacts/*
+!backend/artifacts/.gitkeep
+
+# --- Secretos / env locales ---
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials*.json
+secrets*.json
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Claude Code config local (por desarrollador) ---
+.claude/
